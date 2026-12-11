@@ -1,0 +1,1 @@
+import{n as e}from"../chunks/DRW34idl.js";import{A as t,B as n,k as r,w as i}from"../chunks/DB_kGzax.js";var a=e({prerender:()=>!0,trailingSlash:()=>o}),o=`always`;function s(e,a){var o=t(),s=n(o);i(s,()=>a.children),r(e,o)}export{s as component,a as universal};
